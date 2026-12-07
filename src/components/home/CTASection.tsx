@@ -1,6 +1,6 @@
 import { Phone, MessageCircle, MapPin } from 'lucide-react';
 import { useLanguage } from '../../i18n/LanguageContext';
-import { PHONE_NUMBER, WHATSAPP_DISPLAY, createWhatsAppUrl, createGeneralInquiry } from '../../utils/whatsapp';
+import { PHONE_NUMBER, PHONE_NUMBER_2, WHATSAPP_DISPLAY, createWhatsAppUrl, createGeneralInquiry } from '../../utils/whatsapp';
 
 export function CTASection() {
   const { t, isHindi, isJapanese } = useLanguage();
@@ -30,7 +30,8 @@ export function CTASection() {
               <Phone className="w-7 h-7 text-white" />
             </div>
             <h3 className="font-semibold text-white text-lg mb-1">{t.contact.phone}</h3>
-            <p className="text-white/80">{PHONE_NUMBER}</p>
+            <a href={`tel:+91${PHONE_NUMBER}`} className="block text-white/80 hover:text-white transition-colors">{PHONE_NUMBER}</a>
+            <a href={`tel:+91${PHONE_NUMBER_2}`} className="block text-white/80 hover:text-white transition-colors">{PHONE_NUMBER_2}</a>
           </a>
 
           <a

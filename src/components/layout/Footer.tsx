@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { Phone, MessageCircle, MapPin, Facebook, Instagram, Youtube, Clock, Mail } from 'lucide-react';
 import { Logo } from './Logo';
 import { useLanguage } from '../../i18n/LanguageContext';
-import { PHONE_NUMBER, WHATSAPP_DISPLAY, EMAIL, createWhatsAppUrl, createGeneralInquiry } from '../../utils/whatsapp';
+import { PHONE_NUMBER, PHONE_NUMBER_2, WHATSAPP_DISPLAY, EMAIL, INSTAGRAM_URL, FACEBOOK_URL, createWhatsAppUrl, createGeneralInquiry } from '../../utils/whatsapp';
 
 export function Footer() {
   const { t, isHindi, isJapanese } = useLanguage();
@@ -38,14 +38,18 @@ export function Footer() {
             </p>
             <div className="flex items-center gap-3 mt-6">
               <a
-                href="#"
+                href={FACEBOOK_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary-500 transition-colors"
                 aria-label="Facebook"
               >
                 <Facebook className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary-500 transition-colors"
                 aria-label="Instagram"
               >
@@ -99,8 +103,11 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-primary-500 flex-shrink-0 mt-0.5" />
                 <div>
-                  <a href={`tel:${PHONE_NUMBER}`} className="text-white hover:text-primary-400 transition-colors">
+                  <a href={`tel:+91${PHONE_NUMBER}`} className="block text-white hover:text-primary-400 transition-colors">
                     {PHONE_NUMBER}
+                  </a>
+                  <a href={`tel:+91${PHONE_NUMBER_2}`} className="block text-white hover:text-primary-400 transition-colors">
+                    {PHONE_NUMBER_2}
                   </a>
                 </div>
               </li>

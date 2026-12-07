@@ -5,6 +5,7 @@ import { SocialMediaSection } from '../components/home/SocialMediaSection';
 import { useLanguage } from '../i18n/LanguageContext';
 import {
   PHONE_NUMBER,
+  PHONE_NUMBER_2,
   WHATSAPP_DISPLAY,
   EMAIL,
   openWhatsApp,
@@ -127,7 +128,12 @@ export function ContactPage() {
                 <Phone className="w-7 h-7 text-primary-600" />
               </div>
               <h3 className="font-semibold text-secondary-900 mb-1">{t.contact.phone}</h3>
-              <p className="text-primary-600 font-medium">{PHONE_NUMBER}</p>
+              <a href={`tel:+91${PHONE_NUMBER}`} className="block text-primary-600 font-medium hover:text-primary-700 transition-colors">
+                {PHONE_NUMBER}
+              </a>
+              <a href={`tel:+91${PHONE_NUMBER_2}`} className="block text-primary-600 font-medium hover:text-primary-700 transition-colors">
+                {PHONE_NUMBER_2}
+              </a>
               <p className="text-xs text-secondary-500 mt-2">{isHindi ? 'कॉल करने के लिए टैप करें' : 'Tap to call'}</p>
             </a>
 

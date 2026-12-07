@@ -2,9 +2,7 @@ import { Instagram, Facebook, ExternalLink } from 'lucide-react';
 import { asset } from '../../utils/assets';
 import { SectionHeader } from '../ui/SectionHeader';
 import { useLanguage } from '../../i18n/LanguageContext';
-
-const INSTAGRAM_URL = 'https://www.instagram.com/hariom66om/';
-const FACEBOOK_URL = 'https://www.facebook.com/hariom66om';
+import { INSTAGRAM_URL, FACEBOOK_URL } from '../../utils/whatsapp';
 
 type InstagramPost = {
   id: string;
@@ -100,7 +98,7 @@ export function SocialMediaSection({ variant = 'full' }: SocialMediaSectionProps
               </div>
               <div className="flex-1 min-w-0">
                 <h4 className="font-semibold text-secondary-900 mb-1">Instagram</h4>
-                <p className="text-sm text-secondary-500 truncate">@hariom66om</p>
+                <p className="text-sm text-secondary-500 truncate">@omtourstravels24</p>
               </div>
               <ExternalLink className="w-5 h-5 text-secondary-400 group-hover:text-pink-500 transition-colors flex-shrink-0" />
             </a>
@@ -144,7 +142,7 @@ export function SocialMediaSection({ variant = 'full' }: SocialMediaSectionProps
                   </div>
                   <div>
                     <h3 className="font-semibold text-white">Instagram</h3>
-                    <p className="text-white/80 text-sm">@hariom66om</p>
+                    <p className="text-white/80 text-sm">@omtourstravels24</p>
                   </div>
                 </div>
                 <a

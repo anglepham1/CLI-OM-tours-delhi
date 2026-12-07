@@ -227,5 +227,8 @@ Please share corporate package details.`.trim();
 }
 
 export const PHONE_NUMBER = '9958460684';
+export const PHONE_NUMBER_2 = '8802256622';
 export const WHATSAPP_DISPLAY = '9958460684';
 export const EMAIL = 'omtourstravels24@gmail.com';
+export const INSTAGRAM_URL = 'https://www.instagram.com/omtourstravels24/';
+export const FACEBOOK_URL = 'https://www.facebook.com/p/OM-Tours-Travels-61576667016107/';
